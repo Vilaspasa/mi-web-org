@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> | benova16.org</title>
+  <meta name="description" content="">
+  <link rel="canonical" href="">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+  <article>
+    <header>
+      <h1>LAS PIEDRAS DE LA EMPUÑADURA </h1>
+      <h2 class="subtitulo"></h2>
+    </header>
+
+    <p></p>
+
+    <h2></h2>
+
+    <p></p>
+    <p></p>
+    <p></p>
+
+    <section>
+      <h2>VER MAS </h2>
+      <p></p>
+      <p></p>
+      <ul>
+        <li><strong>:</strong>EL ORIGEN </li>
+        <li><strong>:</strong>COMO SE HIZO</li>
+      </ul>
+      <p></p>
+    </section>
+
+    <figure>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+
+    <h2></h2>
+
+    <p></p>
+
+    <ul>
+      <li><strong>:</strong> </li>
+      <li><strong>:</strong> </li>
+      <li><strong>:</strong> </li>
+    </ul>
+
+    <h2>Las piedras de la empuñadura</h2>
+
+    <p>La empuñadura de la daga de Tutankamón está decorada con oro e incrustaciones de diferentes colores. Entre los materiales identificados figuran lapislázuli, cornalina, malaquita, feldespato verde y jaspe, además de piezas de vidrio coloreado.</p>
+
+    <p>En la parte superior destaca un pomo de cristal de roca, que completa el trabajo ornamental de esta extraordinaria pieza.</p>
+
+    <h3>Su origen</h3>
+
+    <p>Aunque se conocen los materiales utilizados, no se ha podido determinar con certeza el origen geográfico de cada piedra. El lapislázuli, por ejemplo, era un material muy apreciado en el antiguo Egipto y llegaba mediante redes comerciales desde regiones lejanas, especialmente Afganistán.</p>
+
+    <p>La combinación de minerales, vidrio y oro demuestra el alto nivel alcanzado por los artesanos de la época. El posible origen extranjero de la manufactura de la daga continúa siendo objeto de debate entre los investigadores.</p>
+
+ <h2>Referentes documentales y fuentes</h2>
+
+    <ul>
+      <li>
+        <strong>Griffith Institute – Universidad de Oxford:</strong>
+        <a href="https://www.griffith.ox.ac.uk/gri/carter/256k-c256k-3.html" target="_blank" rel="noopener noreferrer">
+          Archivo original de Howard Carter. Descripción y materiales de la empuñadura.
+        </a>
+      </li>
+
+      <li>
+        <strong>Griffith Institute – Tutankhamun Spatial Archive:</strong>
+        <a href="https://tutankhamun.griffith.ox.ac.uk/object-cards/taa-i1256k3recto" target="_blank" rel="noopener noreferrer">
+          Ficha arqueológica original de la daga 256.k.
+        </a>
+      </li>
+
+      <li>
+        <strong>Global Egyptian Museum – Egipto:</strong>
+        <a href="https://www.globalegyptianmuseum.org/detail.aspx?id=15090" target="_blank" rel="noopener noreferrer">
+          Daga y vaina del rey Tutankamón. Museo Egipcio de El Cairo.
+        </a>
+      </li>
+
+      <li>
+        <strong>Ministerio de Turismo y Antigüedades de Egipto:</strong>
+        <a href="https://egymonuments.gov.eg/monuments/tomb-of-tutankhamun/" target="_blank" rel="noopener noreferrer">
+          Documentación oficial sobre la tumba y el tesoro de Tutankamón.
+        </a>
+      </li>
+
+      <li>
+        <strong>The Metropolitan Museum of Art – Nueva York:</strong>
+        <a href="https://resources.metmuseum.org/resources/metpublications/pdf/Afghanistan_Forging_Civilizations_along_the_Silk_Road.pdf" target="_blank" rel="noopener noreferrer">
+          Afghanistan: Forging Civilizations along the Silk Road. Comercio histórico del lapislázuli.
+        </a>
+      </li>
+
+      <li>
+        <strong>Howard Carter – The Tomb of Tut·ankh·Amen:</strong>
+        <a href="https://tutankhamun.griffith.ox.ac.uk/sites/default/files/2026-03/Carter_The_Tomb_of_Tut.ankh_.amen_Volume_II.pdf" target="_blank" rel="noopener noreferrer">
+          Publicación original de la excavación, volumen II.
+        </a>
+      </li>
+    </ul>
+
+  </article>
+
+  <footer>
+    <p>Publicado en <strong>benova16.org</strong> · Proyecto comisariado por <a href="https://artmediterranean.cat" target="_blank" rel="noopener">artmediterranean.cat</a></p>
+  </footer>
+
+</body>
+
+
+
+</html>
