@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITULO_SEO}} | benova16.org</title>
+  <meta name="description" content="{{DESCRIPCION_SEO}}">
+  <link rel="canonical" href="{{URL_CANONICA}}">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <article>
+    <header>
+      <h1>{{TITULO_PRINCIPAL}}</h1>
+      <h2 class="subtitulo">{{SUBTITULO}}</h2>
+    </header>
+
+    <p>{{PARRAFO_INTRODUCCION}}</p>
+
+    <h2>{{ENCABEZADO_SECCION_1}}</h2>
+
+    <p>{{PARRAFO_1_SECCION_1}}</p>
+    <p>{{PARRAFO_2_SECCION_1}}</p>
+    <p>{{PARRAFO_3_SECCION_1}}</p>
+
+    <section>
+      <h2>{{ENCABEZADO_SECCION_2}}</h2>
+      <p>{{PARRAFO_1_SECCION_2}}</p>
+      <p>{{PARRAFO_2_SECCION_2}}</p>
+      <ul>
+        <li><strong>{{TITULO_ITEM_1}}:</strong> {{TEXTO_ITEM_1}}</li>
+        <li><strong>{{TITULO_ITEM_2}}:</strong> {{TEXTO_ITEM_2}}</li>
+      </ul>
+      <p>{{PARRAFO_3_SECCION_2}}</p>
+    </section>
+
+    <figure>
+      <img src="{{RUTA_IMAGEN}}" alt="{{TEXTO_ALTERNATIVO_IMAGEN}}">
+      <figcaption>{{PIE_DE_FOTO}}</figcaption>
+    </figure>
+
+    <h2>{{ENCABEZADO_SECCION_3}}</h2>
+
+    <p>{{PARRAFO_INTRO_SECCION_3}}</p>
+
+    <ul>
+      <li><strong>{{TITULO_LISTA_1}}:</strong> {{TEXTO_LISTA_1}}</li>
+      <li><strong>{{TITULO_LISTA_2}}:</strong> {{TEXTO_LISTA_2}}</li>
+      <li><strong>{{TITULO_LISTA_3}}:</strong> {{TEXTO_LISTA_3}}</li>
+    </ul>
+
+    <h2>{{ENCABEZADO_SECCION_4}}</h2>
+
+    <p>{{PARRAFO_CONCLUSION}}</p>
+  </article>
+
+  <footer>
+    <p>Publicado en <strong>benova16.org</strong> · Proyecto comisariado por <a href="https://artmediterranean.cat" target="_blank" rel="noopener">artmediterranean.cat</a></p>
+  </footer>
+
+</body>
+</html>
