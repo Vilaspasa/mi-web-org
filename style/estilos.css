@@ -58,6 +58,89 @@ p {
   border-radius: 8px;
   transition: background-color 0.2s;
 }
+/* =========================================
+   FOOTER GLOBAL BENOVA16
+   ========================================= */
+
+.footer-benova {
+    width: 100%;
+    background: #34383C;
+    color: #EEEEEE;
+    padding: 38px 5%;
+    border-top: 1px solid #D6B95E;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-contenido {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Lema principal */
+
+.footer-lema {
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #D6B95E;
+    margin: 0 0 18px;
+}
+
+/* Texto descriptivo */
+
+.footer-contenido p {
+    line-height: 1.8;
+}
+
+/* Créditos editoriales */
+
+.footer-creditos {
+    margin-top: 22px;
+    color: #EEEEEE;
+}
+
+.footer-benova a {
+    color: #D6B95E;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-benova a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* Derechos */
+
+.footer-derechos {
+    margin-top: 18px;
+    font-size: 0.82rem;
+    color: #C5C5C5;
+    opacity: 0.85;
+}
+
+/* Adaptación móvil */
+
+@media (max-width: 600px) {
+    .footer-benova {
+        padding: 30px 6%;
+    }
+
+    .footer-lema {
+        font-size: 1.15rem;
+    }
+
+    .footer-contenido p {
+        font-size: 0.92rem;
+    }
+}
+
+
+
+
+
+
 
 .boton:hover {
   background-color: #ea580c;
