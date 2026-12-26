@@ -43,34 +43,84 @@ body {
     li {
       margin-bottom: 0.8rem;
     }
-    footer {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid #dcd6c8;
-      font-size: 0.9rem;
-      color: #666;
-    }
-    footer a {
-      color: #222;
-      text-decoration: none;
-      border-bottom: 1px solid #999;
-    }
-    figure {
-      margin: 2rem 0;
-      text-align: center;
-    }
-    figure img {
-      max-width: 100%;
-      height: auto;
-      border-radius: 4px;
-      border: 1px solid #dcd6c8;
-    }
-    figcaption {
-      font-size: 0.88rem;
-      font-style: italic;
-      color: #666;
-      margin-top: 0.6rem;
+    
+  ```css
+/* =========================================
+   FOOTER GLOBAL BENOVA16
+   ========================================= */
+
+.footer-benova {
+    width: 100%;
+    background: #34383C;
+    color: #EEEEEE;
+    padding: 38px 5%;
+    border-top: 1px solid #D6B95E;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.footer-contenido {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Lema principal */
+
+.footer-lema {
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #D6B95E;
+    margin: 0 0 18px;
+}
+
+/* Texto descriptivo */
+
+.footer-contenido p {
+    line-height: 1.8;
+}
+
+/* Créditos editoriales */
+
+.footer-creditos {
+    margin-top: 22px;
+    color: #EEEEEE;
+}
+
+.footer-benova a {
+    color: #D6B95E;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-benova a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+/* Derechos */
+
+.footer-derechos {
+    margin-top: 18px;
+    font-size: 0.82rem;
+    color: #C5C5C5;
+    opacity: 0.85;
+}
+
+/* Adaptación móvil */
+
+@media (max-width: 600px) {
+    .footer-benova {
+        padding: 30px 6%;
     }
 
-  
+    .footer-lema {
+        font-size: 1.15rem;
+    }
+
+    .footer-contenido p {
+        font-size: 0.92rem;
+    }
+}
+```
 
