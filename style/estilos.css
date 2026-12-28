@@ -36,47 +36,50 @@ body {
 .sidebar-derecha {
   width: 33%;
   background-color: #ffffff;
-  color: #1e293b;
-  padding: 40px 32px;
+  padding: 40px 24px;
   border-left: 1px solid #e2e8f0;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  justify-content: center;
+  gap: 24px;
 }
 
-.sidebar-derecha p {
-  color: #475569;
-  margin-bottom: 16px;
-}
-
+/* Recuadros de la sidebar con el mismo estilo que .tarjeta */
 .articulo-sidebar {
-  padding-bottom: 24px;
-  border-bottom: 1px solid #e2e8f0;
-}
-
-.articulo-sidebar:last-child {
-  border-bottom: none;
-  padding-bottom: 0;
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+  text-align: left;
 }
 
 .articulo-sidebar h2 {
   font-size: 1.25rem;
-  color: #0f172a;
+  color: #f8fafc;
   margin-bottom: 10px;
+}
+
+.articulo-sidebar p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 18px;
 }
 
 .enlace-articulo {
   display: inline-block;
-  color: #ea580c;
+  color: #f97316;
   font-weight: 600;
   text-decoration: none;
   transition: color 0.2s;
 }
 
 .enlace-articulo:hover {
-  color: #c2410c;
+  color: #fb923c;
   text-decoration: underline;
 }
+
 
 /* =========================================
    TARJETA PRINCIPAL (ESTILOS ORIGINALES)
