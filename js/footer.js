@@ -11,8 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
     </p>
 
     <p class="footer-legal">
-      <a href="/politica-de-privacidad.html">Política de Privacidad</a> · 
-      <a href="/politica-de-cookies.html">Política de Cookies</a>
+      <a href="/politica-de-privacidad">Política de Privacidad</a> · 
+      <a href="/politica-de-cookies">Política de Cookies</a>
     </p>
 
     <p class="footer-derechos">
