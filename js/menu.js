@@ -1,3 +1,10 @@
+
+document.addEventListener("DOMContentLoaded", function () {
+    const boton = document.querySelector(".menu-toggle");
+    const menu = document.querySelector(".menu-enlaces");
+    // ... aquí va el resto de tu código JS
+
+
 boton.addEventListener("click", function () {
 
         const abierto = boton.getAttribute("aria-expanded") === "true";
