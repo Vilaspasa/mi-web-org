@@ -1,85 +1,67 @@
- 
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="k5pJDBBMeacTQX3t7crEPSpgtWKvtYu-oX-lGXlG-1s" />
-  <!-- SEO PRINCIPAL -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Benova16 | Tecnología, cultura y conocimiento</title>
-  <meta name="description" content="Benova16: espacio independiente de divulgación, tecnología, proyectos digitales, cultura y conocimiento.">
-  <meta name="robots" content="index, follow">
-  <meta name="author" content="Benova16">
-  <link rel="canonical" href="https://benova16.org/">
-
-  <!-- OPEN GRAPH -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Benova16 | Tecnología, cultura y conocimiento">
-  <meta property="og:description" content="Tecnología, proyectos digitales, cultura y conocimiento.">
-  <meta property="og:url" content="https://benova16.org/">
-  <meta property="og:site_name" content="Benova16">
-
-  <!-- TWITTER / X -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Benova16">
-  <meta name="twitter:description" content="Tecnología, cultura y conocimiento.">
-
-  <!-- ESTILOS -->
-  <link rel="stylesheet" href="style/estilos.css">
-<meta name="google" content="notranslate">
-
+  <link rel="stylesheet" href="estilos.css">
 </head>
-
 <body>
 
-<main class="tarjeta">
-    <span class="etiqueta">Laboratorio digital · En línea</span>
+  <!-- 1. MENÚ SUPERIOR (100% ANCHO) -->
+  <nav class="menu-benova">
+    <button class="menu-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="menu-enlaces">
+      <a href="#">Inicio</a>
+      <a href="#">Artículos</a>
+      <a href="#">Proyectos</a>
+      <a href="#">Contacto</a>
+    </div>
+  </nav>
 
-    <h1>La tecnología también tiene memoria.</h1>
+  <!-- 2. CONTENEDOR DIVIDIDO (67% IZQUIERDA / 33% DERECHA) -->
+  <div class="layout-benova">
 
-    <p>
-      Ideas, experiencias y proyectos que conectan tecnología,
-      creatividad y conocimiento. Un espacio independiente
-      para explorar nuevas posibilidades en el universo digital.
-    </p>
+    <!-- Columna principal (67%) con la tarjeta centrada -->
+    <main class="contenido-principal">
+      <div class="tarjeta">
+        <span class="etiqueta">Laboratorio digital · En línea</span>
+        <h1>La tecnología también tiene memoria.</h1>
+        <p>Ideas, experiencias y proyectos que conectan tecnología, creatividad y conocimiento. Un espacio independiente para explorar nuevas posibilidades en el universo digital.</p>
+        <p><strong>Benova16</strong> abre una nueva etapa: menos límites, más ideas y tecnología al servicio de las personas.</p>
+        <a href="#articulos" class="boton">Explorar laboratorio</a>
+      </div>
+    </main>
 
-    <p>
-      <strong>Benova16</strong> abre una nueva etapa:
-      menos límites, más ideas y tecnología al servicio
-      de las personas.
-    </p>
+    <!-- Sidebar derecha blanca (33%) -->
+    <aside class="sidebar-derecha" id="articulos">
+      
+      <article class="articulo-sidebar">
+        <span class="etiqueta">Artículo inaugural · Arqueología y ciencia</span>
+        <h2>LA DAGA DE TUTANKAMÓN</h2>
+        <p>El misterio del hierro llegado del espacio: descubre cómo los antiguos egipcios forjaron una hoja extraterrestre a partir del meteorito de Kharga en Marsa Matruh, engarzada en oro y cristal de roca.</p>
+        <a href="#" class="enlace-articulo">Leer artículo completo →</a>
+      </article>
 
-  
-    <hr style="margin: 2rem 0; border: 0; border-top: 1px solid #e0e0e0;">
+      <article class="articulo-sidebar">
+        <span class="etiqueta">Artículo inaugural · Exploración espacial y ciencia</span>
+        <h2>VOYAGER: ¿CÓMO SABEMOS QUE ESTÁ ALLÍ?</h2>
+        <p>Dos sondas construidas en los años setenta continúan viajando por el espacio interestelar. ¿Cómo sabemos que siguen allí? Descubre cómo sus señales de radio, la telemetría y las mediciones desde la Tierra permiten seguir su rastro a miles de millones de kilómetros.</p>
+        <a href="#" class="enlace-articulo">Leer artículo completo →</a>
+      </article>
 
-   
-      <span class="etiqueta">Artículo inaugural · Arqueología y ciencia</span>
-      <h2>LA DAGA DE TUTANKAMÓN</h2>
-      <p>
-        El misterio del hierro llegado del espacio: descubre cómo los antiguos egipcios forjaron una hoja extraterrestre a partir del meteorito de Kharga en Marsa Matruh, engarzada en oro y cristal de roca.
-      </p>
-      <a href="/la-daga-de-tutankamon/" class="boton">
-        Leer artículo completo →
-      </a>
+    </aside>
 
-<hr style="margin: 2rem 0; border: 0; border-top: 1px solid #e0e0e0;">
+  </div>
 
-<span class="etiqueta">Artículo inaugural · Exploración espacial y ciencia</span>
+  <!-- 3. AQUÍ SE INYECTA TU FOOTER POR JS AL FINAL DEL BODY (100% ANCHO) -->
+  <!-- Si tu JS busca un div con un id concreto (ej. id="footer"), colócalo aquí debajo -->
+  <script src="/js/footer.js"></script>
 
-<h2>VOYAGER: ¿CÓMO SABEMOS QUE ESTÁ ALLÍ?</h2>
-
-<p>
-Dos sondas construidas en los años setenta continúan viajando por el espacio interestelar. ¿Cómo sabemos que siguen allí? Descubre cómo sus señales de radio, la telemetría y las mediciones desde la Tierra permiten seguir su rastro a miles de millones de kilómetros.
-</p>
-
-<a href="/voyager" class="boton">
-  Leer artículo completo →
-</a>
-
-
- 
-</main>
-
-<script src="/js/footer.js"></script>
 </body>
 </html>
+
