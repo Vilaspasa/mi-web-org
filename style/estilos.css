@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -8,12 +9,78 @@ body {
   font-family: system-ui, -apple-system, sans-serif;
   background-color: #ffffff;
   color: #f8fafc;
+  min-height: 100vh;
   display: flex;
+  flex-direction: column;
+}
+
+/* =========================================
+   ESTRUCTURA DIVIDIDA (67% CONTENIDO / 33% SIDEBAR)
+   ========================================= */
+
+.layout-benova {
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.contenido-principal {
+  width: 67%;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  padding: 20px;
+  padding: 40px 20px;
 }
+
+.sidebar-derecha {
+  width: 33%;
+  background-color: #ffffff;
+  color: #1e293b;
+  padding: 40px 32px;
+  border-left: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.sidebar-derecha p {
+  color: #475569;
+  margin-bottom: 16px;
+}
+
+.articulo-sidebar {
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.articulo-sidebar:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.articulo-sidebar h2 {
+  font-size: 1.25rem;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.enlace-articulo {
+  display: inline-block;
+  color: #ea580c;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.enlace-articulo:hover {
+  color: #c2410c;
+  text-decoration: underline;
+}
+
+/* =========================================
+   TARJETA PRINCIPAL (ESTILOS ORIGINALES)
+   ========================================= */
 
 .tarjeta {
   background-color: #1e293b;
@@ -58,166 +125,172 @@ p {
   border-radius: 8px;
   transition: background-color 0.2s;
 }
-/* =========================================
-   FOOTER GLOBAL BENOVA16
-   ========================================= */
 
-.footer-benova {
-    width: 100%;
-    background: #34383C;
-    color: #EEEEEE;
-    padding: 38px 5%;
-    border-top: 1px solid #D6B95E;
-    text-align: center;
-    box-sizing: border-box;
+.boton:hover {
+  background-color: #ea580c;
 }
 
-.footer-contenido {
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-/* Lema principal */
-
-.footer-lema {
-    font-size: 1.35rem;
-    font-weight: 600;
-    letter-spacing: 0.5px;
-    color: #D6B95E;
-    margin: 0 0 18px;
-}
-
-/* Texto descriptivo */
-
-.footer-contenido p {
-    line-height: 1.8;
-}
-
-/* Créditos editoriales */
-
-.footer-creditos {
-    margin-top: 22px;
-    color: #EEEEEE;
-}
-
-.footer-benova a {
-    color: #D6B95E;
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-.footer-benova a:hover {
-    color: #FFFFFF;
-    text-decoration: underline;
-}
-
-/* Derechos */
-
-.footer-derechos {
-    margin-top: 18px;
-    font-size: 0.82rem;
-    color: #C5C5C5;
-    opacity: 0.85;
-}
-
-/* Adaptación móvil */
-
-@media (max-width: 600px) {
-    .footer-benova {
-        padding: 30px 6%;
-    }
-
-    .footer-lema {
-        font-size: 1.15rem;
-    }
-
-    .footer-contenido p {
-        font-size: 0.92rem;
-    }
-}
 /* =========================================
    MENU HAMBURGUESA BENOVA16
    ========================================= */
 
 .menu-benova {
-    position: relative;
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    padding: 15px 5%;
-    background: #34383C;
-    border-bottom: 1px solid #D6B95E;
-    z-index: 1000;
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 15px 5%;
+  background: #34383C;
+  border-bottom: 1px solid #D6B95E;
+  z-index: 1000;
 }
 
-/* Botón hamburguesa */
-
 .menu-toggle {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 6px;
-    width: 44px;
-    height: 40px;
-    padding: 7px;
-    background: transparent;
-    border: 1px solid #D6B95E;
-    border-radius: 4px;
-    cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 44px;
+  height: 40px;
+  padding: 7px;
+  background: transparent;
+  border: 1px solid #D6B95E;
+  border-radius: 4px;
+  cursor: pointer;
 }
 
 .menu-toggle span {
-    display: block;
-    width: 100%;
-    height: 2px;
-    background: #D6B95E;
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: #D6B95E;
 }
 
-/* Enlaces */
-
 .menu-enlaces {
-    display: none;
-    position: absolute;
-    top: 100%;
-    right: 5%;
-    min-width: 220px;
-    background: #34383C;
-    border: 1px solid #6F5C2D;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 5%;
+  min-width: 220px;
+  background: #34383C;
+  border: 1px solid #6F5C2D;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
 }
 
 .menu-enlaces.menu-abierto {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 .menu-enlaces a {
-    display: block;
-    padding: 14px 20px;
-    color: #EEEEEE;
-    text-decoration: none;
-    border-bottom: 1px solid #55595D;
-    transition: background 0.3s, color 0.3s;
+  display: block;
+  padding: 14px 20px;
+  color: #EEEEEE;
+  text-decoration: none;
+  border-bottom: 1px solid #55595D;
+  transition: background 0.3s, color 0.3s;
 }
 
 .menu-enlaces a:last-child {
-    border-bottom: none;
+  border-bottom: none;
 }
 
 .menu-enlaces a:hover {
-    background: #454B50;
-    color: #D6B95E;
+  background: #454B50;
+  color: #D6B95E;
 }
-
-/* Accesibilidad */
 
 .menu-toggle:focus-visible,
 .menu-enlaces a:focus-visible {
-    outline: 2px solid #D6B95E;
-    outline-offset: 3px;
+  outline: 2px solid #D6B95E;
+  outline-offset: 3px;
 }
 
+/* =========================================
+   FOOTER GLOBAL BENOVA16
+   ========================================= */
 
-.boton:hover {
-  background-color: #ea580c;
+.footer-benova {
+  width: 100%;
+  background: #34383C;
+  color: #EEEEEE;
+  padding: 38px 5%;
+  border-top: 1px solid #D6B95E;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.footer-contenido {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.footer-lema {
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #D6B95E;
+  margin: 0 0 18px;
+}
+
+.footer-contenido p {
+  line-height: 1.8;
+}
+
+.footer-creditos {
+  margin-top: 22px;
+  color: #EEEEEE;
+}
+
+.footer-benova a {
+  color: #D6B95E;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-benova a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+.footer-derechos {
+  margin-top: 18px;
+  font-size: 0.82rem;
+  color: #C5C5C5;
+  opacity: 0.85;
+}
+
+/* =========================================
+   ADAPTACIÓN MÓVIL Y TABLET
+   ========================================= */
+
+@media (max-width: 768px) {
+  .layout-benova {
+    flex-direction: column;
+  }
+
+  .contenido-principal,
+  .sidebar-derecha {
+    width: 100%;
+  }
+
+  .sidebar-derecha {
+    border-left: none;
+    border-top: 1px solid #e2e8f0;
+    padding: 32px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-benova {
+    padding: 30px 6%;
+  }
+
+  .footer-lema {
+    font-size: 1.15rem;
+  }
+
+  .footer-contenido p {
+    font-size: 0.92rem;
+  }
 }
