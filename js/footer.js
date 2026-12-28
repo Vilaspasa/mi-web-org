@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
     </p>
 
     <p class="footer-legal">
-    <a href="/a-cerca-de-benova16">Author</a>
+    <a href="https://artmediterranean.blogspot.com/">Author</a>
       <a href="/politica-de-privacidad">Política de Privacidad</a> · 
       <a href="/politica-de-cookies">Política de Cookies</a>
     </p>
