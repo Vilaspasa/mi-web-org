@@ -1,33 +1,30 @@
 document.addEventListener("DOMContentLoaded", function () {
   const footerHTML = `
-    <footer class="footer-benova">
-      <div class="footer-contenido">
+ <footer class="footer-benova">
+  <div class="footer-contenido">
 
-        <p class="footer-lema">
-          La tecnología también tiene memoria.
-        </p>
+    <p class="footer-creditos">
+      Un proyecto editorial comisariado por
+      <a href="https://artmediterranean.cat"
+         target="_blank"
+         rel="noopener noreferrer">ArtMediterranean.cat</a>
+    </p>
 
-        <p>
-          <strong>benova16.org</strong> es un espacio independiente
-          dedicado a la tecnología, la investigación y la difusión
-          del conocimiento. Un lugar donde las experiencias del pasado
-          dialogan con las ideas del presente y las posibilidades del futuro.
-        </p>
+    <p class="footer-legal">
+      <a href="/politica-de-privacidad.html">Política de Privacidad</a> · 
+      <a href="/politica-de-cookies.html">Política de Cookies</a>
+    </p>
 
-        <p class="footer-creditos">
-          Un proyecto editorial comisariado por
-          <a href="https://artmediterranean.cat"
-             target="_blank"
-             rel="noopener noreferrer">ArtMediterranean.cat</a>
-        </p>
+    <p class="footer-derechos">
+      © 2027 benova16.org · Todos los derechos reservados.
+    </p>
 
-        <p class="footer-derechos">
-          © 2027 benova16.org · Todos los derechos reservados.
-        </p>
+  </div>
+</footer>
 
-      </div>
-    </footer>
   `;
 
   document.body.insertAdjacentHTML("beforeend", footerHTML);
 });
+
+
