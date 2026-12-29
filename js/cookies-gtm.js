@@ -35,7 +35,8 @@
         const firstScript = document.getElementsByTagName('script')[0];
         const gtmScript = document.createElement('script');
         gtmScript.async = true;
-        gtmScript.src = 'https://googletagmanager.com' + GTM_ID;
+       gtmScript.src = 'https://googletagmanager.com' + GTM_ID;
+
         firstScript.parentNode.insertBefore(gtmScript, firstScript);
     }
 
