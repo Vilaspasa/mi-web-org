@@ -2,10 +2,19 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <script src="/js/gtm-loader.js" async></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Script de consentimiento + Google Tag Manager -->
+  <script src="/js/benova-consent-gtm.js"></script>
+
+  <!-- SEO PRINCIPAL -->
   <title>Benova16 | Tecnología, cultura y conocimiento</title>
-  <link rel="stylesheet" href="style/estilos.css?v=3">
+  <meta name="description" content="Benova16: espacio independiente de divulgación, tecnología, proyectos digitales, cultura y conocimiento.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Benova16">
+  <link rel="canonical" href="https://benova16.org">
+
+  <link rel="stylesheet" href="/style/estilos.css?v=4">
 </head>
 <body>
 
@@ -17,52 +26,58 @@
       <span></span>
     </button>
     <div class="menu-enlaces">
-      <a href="/index">Inicio</a>
+      <a href="/">Inicio</a>
       <a href="/voyager">Voyager</a>
-      <a href="/daga-tutankamon">La daga de Tutankamonr</a>
-     <a href="/oklo">Oklo</a>
+      <a href="/daga-tutankamon">La daga de Tutankamón</a>
+      <a href="/oklo">Oklo</a>
     </div>
   </nav>
 
-    <h1>Benova16 | Tecnología, cultura y conocimiento</h1>
+  <!-- 2. CONTENEDOR DIVIDIDO (67% IZQUIERDA / 33% DERECHA) -->
   <div class="layout-benova">
+
+    <!-- Columna principal (67%) -->
     <main class="contenido-principal">
-    <h2>Un espacio para las ideas</h2>
+      <div class="tarjeta">
 
-    <p class="texto-destacado">
-      La tecnología no es solamente una herramienta.
-      También es una historia de experiencias, descubrimientos
-      y posibilidades que evolucionan con el tiempo.
-    </p>
+        <h1>Benova16 | Tecnología, cultura y conocimiento</h1>
 
-    <p>
-      Ideas, experiencias y proyectos que conectan tecnología,
-      creatividad y conocimiento. Un espacio independiente
-      para explorar nuevas posibilidades en el universo digital.
-    </p>
+        <h2>Un espacio para las ideas</h2>
 
-    <p>
-      <strong>Benova16</strong> abre una nueva etapa:
-      menos límites, más ideas y tecnología al servicio
-      de las personas.
-    </p>
+        <p class="texto-destacado">
+          La tecnología no es solamente una herramienta.
+          También es una historia de experiencias, descubrimientos
+          y posibilidades que evolucionan con el tiempo.
+        </p>
 
-  
-    <h2>La curiosidad como punto de partida.</h2>
+        <p>
+          Ideas, experiencias y proyectos que conectan tecnología,
+          creatividad y conocimiento. Un espacio independiente
+          para explorar nuevas posibilidades en el universo digital.
+        </p>
 
-    <p>
-      Detrás de cada proyecto hay una pregunta, una inquietud
-      o el deseo de comprender cómo funcionan las cosas.
-      Esa curiosidad es el hilo conductor de Benova16.
-    </p>
+        <p>
+          <strong>Benova16</strong> abre una nueva etapa:
+          menos límites, más ideas y tecnología al servicio
+          de las personas.
+        </p>
 
-    <p>
-      Una mirada independiente que entiende la tecnología
-      como un territorio abierto al aprendizaje,
-      la experimentación y la creatividad.
-    </p>
+        <h2>La curiosidad como punto de partida</h2>
 
-  </section>
+        <p>
+          Detrás de cada proyecto hay una pregunta, una inquietud
+          o el deseo de comprender cómo funcionan las cosas.
+          Esa curiosidad es el hilo conductor de Benova16.
+        </p>
+
+        <p>
+          Una mirada independiente que entiende la tecnología
+          como un territorio abierto al aprendizaje,
+          la experimentación y la creatividad.
+        </p>
+
+      </div>
+    </main>
 
     <!-- Sidebar derecha blanca (33%) -->
     <aside class="sidebar-derecha" id="articulos">
@@ -71,25 +86,22 @@
         <span class="etiqueta">Artículo inaugural · Arqueología y ciencia</span>
         <h2>LA DAGA DE TUTANKAMÓN</h2>
         <p>El misterio del hierro llegado del espacio: descubre cómo los antiguos egipcios forjaron una hoja extraterrestre a partir del meteorito de Kharga en Marsa Matruh, engarzada en oro y cristal de roca.</p>
-        <a href="/daga-tutankamons" class="enlace-articulo">Leer artículo completo sobre el misterio de la daga de hierro de Tutankamon →</a>
+        <a href="/daga-tutankamon" class="enlace-articulo">Leer artículo completo sobre el misterio de la daga de hierro de Tutankamón →</a>
       </article>
 
       <article class="articulo-sidebar">
         <span class="etiqueta">Artículo inaugural · Exploración espacial y ciencia</span>
         <h2>VOYAGER: ¿CÓMO SABEMOS QUE ESTÁ ALLÍ?</h2>
         <p>Dos sondas construidas en los años setenta continúan viajando por el espacio interestelar. ¿Cómo sabemos que siguen allí? Descubre cómo sus señales de radio, la telemetría y las mediciones desde la Tierra permiten seguir su rastro a miles de millones de kilómetros.</p>
-        <a href="/voyager" class="enlace-articulo">Leer artículo completo sobre como sabemoa que esta alli la sonda Voyager1 →</a>
+        <a href="/voyager" class="enlace-articulo">Leer artículo completo sobre cómo sabemos que está allí la sonda Voyager 1 →</a>
       </article>
 
     </aside>
 
   </div>
 
-  <!-- 3. AQUÍ SE INYECTA TU FOOTER POR JS AL FINAL DEL BODY (100% ANCHO) -->
-  <!-- Si tu JS busca un div con un id concreto (ej. id="footer"), colócalo aquí debajo -->
+  <!-- 3. FOOTER INYECTADO POR JS AL FINAL DEL BODY -->
   <script src="/js/footer.js"></script>
 
 </body>
 </html>
-
-
