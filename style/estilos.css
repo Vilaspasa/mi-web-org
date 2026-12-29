@@ -324,3 +324,114 @@ figcaption {
     font-size: 0.92rem;
   }
 }
+/* ==================================================
+BENOVA· CONFIGURACIÓN DE COOKIES
+   ================================================== */
+
+.artmed-cookie-settings {
+    max-width: 850px;
+    margin: 45px auto;
+    padding: 35px;
+    color: #333;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+}
+
+.artmed-cookie-settings .etiqueta {
+    color: #4c8a91;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.artmed-cookie-settings h1 {
+    color: #1A90D3;
+    margin: 20px 0;
+}
+
+.artmed-cookie-settings h2 {
+    color: #1A90D3;
+    font-size: 19px;
+}
+
+.artmed-cookie-settings p {
+    line-height: 1.8;
+}
+
+.cookie-category {
+    padding: 20px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.cookie-category label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.cookie-category input {
+    margin-right: 10px;
+    accent-color: #4c8a91;
+}
+
+.cookie-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.cookie-buttons button {
+    padding: 12px 18px;
+    border: 1px solid #deca97;
+    border-radius: 4px;
+    background: #000;
+    color: #deca97;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.cookie-buttons button:hover {
+    background: #deca97;
+    color: #000;
+}
+
+#am-cookie-message {
+    margin-top: 20px;
+    font-weight: 600;
+    color: #4c8a91;
+}
+
+@media (max-width: 600px) {
+    .artmed-cookie-settings {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+
+    .cookie-buttons {
+        flex-direction: column;
+    }
+
+    .cookie-buttons button {
+        width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
