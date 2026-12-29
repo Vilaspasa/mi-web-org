@@ -1,11 +1,10 @@
 
 document.addEventListener("DOMContentLoaded", function () {
+
     const boton = document.querySelector(".menu-toggle");
     const menu = document.querySelector(".menu-enlaces");
-    // ... aquí va el resto de tu código JS
 
-
-boton.addEventListener("click", function () {
+    boton.addEventListener("click", function () {
 
         const abierto = boton.getAttribute("aria-expanded") === "true";
 
@@ -20,7 +19,6 @@ boton.addEventListener("click", function () {
 
     });
 
-    // Cerrar al pulsar un enlace
     menu.querySelectorAll("a").forEach(function (enlace) {
         enlace.addEventListener("click", function () {
             menu.classList.remove("menu-abierto");
@@ -29,7 +27,6 @@ boton.addEventListener("click", function () {
         });
     });
 
-    // Cerrar al pulsar fuera del menú
     document.addEventListener("click", function (evento) {
         if (!menu.contains(evento.target) &&
             !boton.contains(evento.target)) {
@@ -40,7 +37,6 @@ boton.addEventListener("click", function () {
         }
     });
 
-    // Cerrar con Escape
     document.addEventListener("keydown", function (evento) {
         if (evento.key === "Escape") {
             menu.classList.remove("menu-abierto");
