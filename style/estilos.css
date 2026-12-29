@@ -208,7 +208,34 @@ p {
   outline: 2px solid #D6B95E;
   outline-offset: 3px;
 }
+/* =========================================
+   IMÁGENES
+   ========================================= */
 
+figure {
+    margin: 2rem auto;
+    text-align: center;
+    max-width: 100%;
+}
+
+figure img {
+    display: block;
+    max-width: 100%;
+    max-height: 460px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 4px;
+    border: 1px solid #dcd6c8;
+}
+
+figcaption {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: #666;
+    margin-top: 0.6rem;
+}
 /* =========================================
    FOOTER GLOBAL BENOVA16
    ========================================= */
