@@ -409,127 +409,67 @@ figcaption {
     font-size: 0.92rem;
   }
 }
-/* ==================================================
-BENOVA· CONFIGURACIÓN DE COOKIES
-   ================================================== */
-
-.artmed-cookie-settings {
-    max-width: 850px;
-    margin: 45px auto;
-    padding: 35px;
-    color: #333;
-    background: #fff;
-    border: 1px solid #e5e5e5;
-}
-
-.artmed-cookie-settings .etiqueta {
-    color: #4c8a91;
-    font-size: 12px;
-    letter-spacing: 2px;
-    font-weight: 700;
-}
-
-.artmed-cookie-settings h1 {
-    color: #1A90D3;
-    margin: 20px 0;
-}
-
-.artmed-cookie-settings h2 {
-    color: #1A90D3;
-    font-size: 19px;
-}
-
-.artmed-cookie-settings p {
-    line-height: 1.8;
-}
-
-.cookie-category {
-    padding: 20px 0;
-    border-bottom: 1px solid #ddd;
-}
-
-.cookie-category label {
-    display: block;
-    margin-top: 15px;
-    font-weight: 600;
-}
-
-.cookie-category input {
-    margin-right: 10px;
-    accent-color: #4c8a91;
-}
-
-.cookie-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 30px;
-}
-
-.cookie-buttons button {
-    padding: 12px 18px;
-    border: 1px solid #deca97;
-    border-radius: 4px;
-    background: #000;
-    color: #deca97;
-    cursor: pointer;
-    font-size: 13px;
-}
-
-.cookie-buttons button:hover {
-    background: #deca97;
-    color: #000;
-}
-
-#am-cookie-message {
-    margin-top: 20px;
-    font-weight: 600;
-    color: #4c8a91;
-}
-
-@media (max-width: 600px) {
-    .artmed-cookie-settings {
-        margin: 20px 10px;
-        padding: 20px;
-    }
-
-    .cookie-buttons {
-        flex-direction: column;
-    }
-
-    .cookie-buttons button {
-        width: 100%;
-    }
-}
 
 /* ==================================================
-   BENOVA · BANNER FLOTANTE DE COOKIES
+   BENOVA16 · BARRA FLOTANTE DE COOKIES
    ================================================== */
-#cookies-eu-banner {
+
+#benova-cookie-banner {
     position: fixed;
     bottom: 0;
     left: 0;
     right: 0;
-    background: #fff;
-    color: #333;
-    border-top: 2px solid #deca97;
-    padding: 20px 35px;
-    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.08);
-    z-index: 9999;
+    z-index: 99999;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 15px;
+    gap: 18px;
+    padding: 22px 35px;
+    background: #fff;
+    color: #333;
+    border-top: 2px solid #deca97;
+    box-shadow: 0 -4px 18px rgba(0,0,0,.12);
+    font-family: inherit;
 }
 
-/* Importante para que el atributo hidden del JS funcione con display: flex */
-#cookies-eu-banner[hidden] {
-    display: none;
+#benova-cookie-banner[hidden],
+#benova-cookie-tab[hidden] {
+    display: none !important;
 }
 
-#cookies-eu-banner button {
-    padding: 10px 18px;
+.benova-cookie-content {
+    flex: 1 1 300px;
+}
+
+.benova-cookie-content strong {
+    display: block;
+    color: #1A90D3;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.benova-cookie-content p {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 8px;
+}
+
+.benova-cookie-content a {
+    color: #4c8a91;
+    font-size: 13px;
+    text-decoration: underline;
+}
+
+.benova-cookie-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#benova-cookie-banner button {
+    padding: 11px 17px;
     border: 1px solid #deca97;
     border-radius: 4px;
     background: #000;
@@ -538,23 +478,91 @@ BENOVA· CONFIGURACIÓN DE COOKIES
     font-size: 13px;
 }
 
-#cookies-eu-banner button:hover {
+#benova-cookie-banner button:hover {
     background: #deca97;
     color: #000;
 }
 
+#bc-options {
+    flex: 1 1 100%;
+    padding-top: 15px;
+    border-top: 1px solid #e5e5e5;
+}
 
+#bc-options[hidden] {
+    display: none !important;
+}
 
+#bc-options label {
+    display: inline-block;
+    margin: 8px 18px 8px 0;
+    color: #333;
+    font-size: 14px;
+}
 
+#bc-options input {
+    accent-color: #4c8a91;
+    margin-right: 7px;
+}
 
+#bc-options button {
+    display: block;
+    margin-top: 12px;
+}
 
+/* GALLETA PERMANENTE */
 
+#benova-cookie-tab {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 100000;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid #deca97;
+    border-radius: 50%;
+    background: #000;
+    color: #deca97;
+    cursor: pointer;
+    box-shadow: 0 3px 12px rgba(0,0,0,.2);
+}
 
+#benova-cookie-tab svg {
+    width: 25px;
+    height: 25px;
+}
 
+#benova-cookie-tab:hover {
+    background: #deca97;
+    color: #000;
+}
 
+/* MÓVILES */
 
+@media (max-width: 600px) {
+    #benova-cookie-banner {
+        padding: 18px;
+        gap: 14px;
+    }
 
+    .benova-cookie-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
 
+    #benova-cookie-banner button {
+        width: 100%;
+    }
+
+    #benova-cookie-tab {
+        right: 15px;
+        bottom: 15px;
+    }
+}
 
 
 
