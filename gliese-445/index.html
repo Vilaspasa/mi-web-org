@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Script único de consentimiento + Google Tag Manager -->
-  <script src="/js/cookies-consent-gtm.js"></script>
+  <script src="/js/cookies-gtm.js"></script>
 
   <!-- SEO PRINCIPAL -->
   <title>Gliese 445: la estrella que espera a la Voyager 1 · Benova16</title>
@@ -19,7 +19,7 @@
 <body>
 
   <!-- 1. MENÚ SUPERIOR DINÁMICO -->
-  <script src="/js/menu.js" defer></script>
+  <script src="/js/header.js" defer></script>
 
   <!-- 2. CONTENEDOR DIVIDIDO (67% IZQUIERDA / 33% DERECHA) -->
   <div class="layout-benova">
@@ -161,13 +161,8 @@
         <p><small>Documentación científica: NASA / JPL-Caltech.</small></p>
 
       </div>
-    </main>
-
-    <!-- BARRA LATERAL / SIDEBAR (33%) -->
-    <aside class="sidebar-derecha" id="articulos">
-
-      <section class="articulo-sidebar">
-        <span class="etiqueta">Datos clave</span>
+    <div class="tarjeta">
+<span class="etiqueta">Datos clave</span>
         <h2>Ficha técnica del encuentro</h2>
         <ul>
           <li><strong>Estrella destino:</strong> Gliese 445 (AC +79 3888).</li>
@@ -178,26 +173,28 @@
         </ul>
       </section>
 
-      <article class="articulo-sidebar">
+      <article>
         <span class="etiqueta">Serie Voyager</span>
         <h2>VOYAGER: ¿CÓMO SABEMOS QUE ESTÁ ALLÍ?</h2>
         <p>Dos sondas construidas en los años setenta continúan viajando por el espacio interestelar. Descubre cómo sus señales permiten seguir su rastro.</p>
         <a href="/voyager" class="enlace-articulo">Leer sobre la sonda Voyager 1 →</a>
       </article>
 
-      <article class="articulo-sidebar">
+      <article>
         <span class="etiqueta">Geología y física nuclear</span>
         <h2>OKLO: El reactor natural</h2>
         <p>Descubre cómo hace dos mil millones de años la naturaleza puso en marcha dieciséis reactores de fisión nuclear en el corazón de África.</p>
         <a href="/oklo" class="enlace-articulo">Leer sobre Oklo →</a>
       </article>
+       </div>
+ </main>
 
     </aside>
 
   </div>
   <!-- 3. FOOTER INYECTADO POR JS -->
   <script src="/js/footer.js"></script>
-  <script src="/js/menu.js"></script>
+
 
 </body>
 </html>
