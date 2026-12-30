@@ -471,36 +471,38 @@ figcaption {
     display: block;
     margin-top: 12px;
 }
-
-/* GALLETA PERMANENTE */
+/* GALLETA PERMANENTE (MÁS GRANDE Y A LA DERECHA) */
 
 #benova-cookie-tab {
     position: fixed;
-    right: 22px;
-    bottom: 22px;
+    right: 24px;
+    left: auto; /* Asegura que no se vaya a la izquierda */
+    bottom: 24px;
     z-index: 100000;
-    width: 48px;
-    height: 48px;
+    width: 60px;  /* Antes 48px */
+    height: 60px; /* Antes 48px */
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 10px;
-    border: 1px solid #deca97;
+    padding: 12px;
+    border: 1.5px solid #deca97;
     border-radius: 50%;
     background: #000;
     color: #deca97;
     cursor: pointer;
-    box-shadow: 0 3px 12px rgba(0,0,0,.2);
+    box-shadow: 0 4px 15px rgba(0,0,0,.28);
+    transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
 }
 
 #benova-cookie-tab svg {
-    width: 25px;
-    height: 25px;
+    width: 32px;  /* Antes 25px */
+    height: 32px; /* Antes 25px */
 }
 
 #benova-cookie-tab:hover {
     background: #deca97;
     color: #000;
+    transform: scale(1.06); /* Pequeño efecto elegante al pasar el ratón */
 }
 
 /* MÓVILES */
@@ -521,12 +523,17 @@ figcaption {
     }
 
     #benova-cookie-tab {
-        right: 15px;
-        bottom: 15px;
+        right: 18px;
+        left: auto;
+        bottom: 18px;
+        width: 54px;
+        height: 54px;
+    }
+
+    #benova-cookie-tab svg {
+        width: 28px;
+        height: 28px;
     }
 }
-
-
-
 
 
