@@ -1,80 +1,96 @@
 (function () {
-  // Evitar que se ejecute dos veces si se carga accidentalmente duplicado
   if (document.querySelector('.benova-header')) return;
 
-  // 1. Crear e inyectar los estilos CSS (Header + Menú + Responsive)
   const style = document.createElement('style');
   style.textContent = `
     .benova-header {
       background: linear-gradient(135deg, #241711 0%, #3d271d 100%);
       color: #faf5ee;
-      padding: 1.5rem 1.5rem 4rem 1.5rem;
+      padding: 0 0 4rem 0;
       text-align: center;
       font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    /* TU CSS DEL MENÚ EXACTO SIN CAMBIOS */
+    .menu-benova {
       position: relative;
-    }
-
-    /* Barra de navegación superior */
-    .benova-nav {
-      max-width: 1100px;
-      margin: 0 auto 2.5rem auto;
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
-    }
-    .benova-logo-mini {
-      font-weight: 800;
-      font-size: 1.25rem;
-      color: #faf5ee;
-      text-decoration: none;
-      letter-spacing: -0.02em;
-    }
-    .benova-logo-mini span {
-      color: #f2b705;
+      padding: 15px 5%;
+      background: #34383C;
+      border-bottom: 1px solid #D6B95E;
+      z-index: 1000;
+      margin-bottom: 3rem;
     }
 
-    /* Enlaces del menú */
-    .benova-menu {
-      list-style: none;
+    .menu-toggle {
       display: flex;
-      gap: 1.75rem;
-      margin: 0;
-      padding: 0;
-    }
-    .benova-menu a {
-      color: #d6c7b8;
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 1rem;
-      transition: color 0.2s ease;
-    }
-    .benova-menu a:hover {
-      color: #f2b705;
-    }
-
-    /* Botón hamburguesa (oculto en PC) */
-    .benova-burger {
-      display: none;
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 0.5rem;
       flex-direction: column;
-      gap: 5px;
-    }
-    .benova-burger span {
-      display: block;
-      width: 26px;
-      height: 3px;
-      background-color: #f2b705; /* Amarillo dorado a juego */
-      border-radius: 2px;
-      transition: transform 0.3s ease, opacity 0.3s ease;
+      justify-content: center;
+      gap: 6px;
+      width: 44px;
+      height: 40px;
+      padding: 7px;
+      background: transparent;
+      border: 1px solid #D6B95E;
+      border-radius: 4px;
+      cursor: pointer;
     }
 
-    /* Contenido central del Header */
+    .menu-toggle span {
+      display: block;
+      width: 100%;
+      height: 2px;
+      background: #D6B95E;
+    }
+
+    .menu-enlaces {
+      display: none;
+      position: absolute;
+      top: 100%;
+      right: 5%;
+      min-width: 220px;
+      background: #34383C;
+      border: 1px solid #6F5C2D;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+      text-align: left;
+    }
+
+    .menu-enlaces.menu-abierto {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .menu-enlaces a {
+      display: block;
+      padding: 14px 20px;
+      color: #EEEEEE;
+      text-decoration: none;
+      border-bottom: 1px solid #55595D;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    .menu-enlaces a:last-child {
+      border-bottom: none;
+    }
+
+    .menu-enlaces a:hover {
+      background: #454B50;
+      color: #D6B95E;
+    }
+
+    .menu-toggle:focus-visible,
+    .menu-enlaces a:focus-visible {
+      outline: 2px solid #D6B95E;
+      outline-offset: 3px;
+    }
+
+    /* TU CSS DEL HEADER EXACTO */
     .benova-container {
       max-width: 900px;
       margin: 0 auto;
+      padding: 0 1.5rem;
     }
     .benova-title {
       font-size: clamp(2.2rem, 5vw, 3.5rem);
@@ -96,47 +112,18 @@
       color: #d6c7b8;
       margin: 0;
     }
-
-    /* Diseño adaptable para móviles */
-    @media (max-width: 768px) {
-      .benova-burger {
-        display: flex;
-      }
-      .benova-menu {
-        display: none;
-        flex-direction: column;
-        gap: 1rem;
-        background-color: #1c110c;
-        position: absolute;
-        top: 4.5rem;
-        left: 1.5rem;
-        right: 1.5rem;
-        padding: 1.5rem;
-        border-radius: 8px;
-        border: 1px solid #4a3024;
-        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-        z-index: 1000;
-      }
-      .benova-menu.is-open {
-        display: flex;
-      }
-    }
   `;
   document.head.appendChild(style);
 
-  // 2. Crear la estructura HTML del header y el menú
   const headerHTML = `
     <header class="benova-header">
-      <nav class="benova-nav" aria-label="Navegación principal">
-        <a href="/" class="benova-logo-mini">Benova<span>16</span></a>
-        
-        <button class="benova-burger" aria-label="Abrir menú" aria-expanded="false">
+      <nav class="menu-benova">
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
           <span></span>
           <span></span>
           <span></span>
         </button>
-
-        <ul class="benova-menu">
+        <div class="menu-enlaces">
           <a href="/index.html">Inicio</a>
       <a href="/voyager.html">Voyager ¿sabemos donde esta realmente?</a>
       <a href="/la-daga-de-tutankamon.html">La daga meteoritica de Tutankamón</a>
@@ -144,6 +131,7 @@
 <a href="/el-meteorito.html">El meteorito de Kharga </a>
       <a href="/oklo.html">Oklo-el reactor nuclear Terrestre</a>
     <a href="/gliese-445">Gliese-445-Esperando a Voyager 1</a>
+        </div>
       </nav>
 
       <div class="benova-container">
@@ -154,17 +142,16 @@
     </header>
   `;
 
-  // 3. Insertar en el documento y activar la interactividad del menú
   function insertarHeader() {
     document.body.insertAdjacentHTML('afterbegin', headerHTML);
 
-    const burger = document.querySelector('.benova-burger');
-    const menu = document.querySelector('.benova-menu');
+    const toggle = document.querySelector('.menu-toggle');
+    const enlaces = document.querySelector('.menu-enlaces');
 
-    if (burger && menu) {
-      burger.addEventListener('click', () => {
-        const abierto = menu.classList.toggle('is-open');
-        burger.setAttribute('aria-expanded', abierto);
+    if (toggle && enlaces) {
+      toggle.addEventListener('click', () => {
+        const abierto = enlaces.classList.toggle('menu-abierto');
+        toggle.setAttribute('aria-expanded', abierto);
       });
     }
   }
@@ -175,6 +162,8 @@
     insertarHeader();
   }
 })();
+
+
 
 
 
