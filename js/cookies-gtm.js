@@ -1,169 +1,308 @@
+
 /* ==================================================
-  BENOVA · CONSENTIMIENTO Y GOOGLE TAG MANAGER (GTM)
+   BENOVA16 · SISTEMA DE COOKIES Y GOOGLE TAG MANAGER
    ================================================== */
 
 (function () {
 
-    const STORAGE_KEY = 'benova_cookie_preferences';
     const GTM_ID = 'GTM-56ZLFPCD';
+    const STORAGE_KEY = 'benova_cookie_preferences';
 
-    // 1. Inicializar dataLayer y gtag antes de cargar GTM
+    // 1. Inicializar Google Tag Manager y Consent Mode v2
+
     window.dataLayer = window.dataLayer || [];
+
     function gtag() {
         window.dataLayer.push(arguments);
     }
 
-    // 2. Establecer Consent Mode v2 por defecto en "denied" (Obligatorio en Europa/RGPD)
     gtag('consent', 'default', {
-        'ad_storage': 'denied',
-        'ad_user_data': 'denied',
-        'ad_personalization': 'denied',
-        'analytics_storage': 'denied',
-        'wait_for_update': 500
+        analytics_storage: 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        security_storage: 'granted',
+        wait_for_update: 500
     });
 
-    // 3. Cargar el contenedor oficial de Google Tag Manager
-    function loadGTM() {
-        if (window.benovaGTMloaded) return;
-        window.benovaGTMloaded = true;
+    // 2. Recuperar preferencias guardadas
 
-        window.dataLayer.push({
-            'gtm.start': new Date().getTime(),
-            event: 'gtm.js'
-        });
-
-        const firstScript = document.getElementsByTagName('script')[0];
-        const gtmScript = document.createElement('script');
-        gtmScript.async = true;
-       gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
-
-        firstScript.parentNode.insertBefore(gtmScript, firstScript);
-    }
-
-    // Ejecutamos GTM desde el inicio (respetará los permisos "denied" hasta que el usuario acepte)
-    loadGTM();
-
-    function getPreferences() {
+    function getConsent() {
         try {
-            return JSON.parse(localStorage.getItem(STORAGE_KEY));
-        } catch (e) {
-            return null;
-        }
+            const p = JSON.parse(localStorage.getItem(STORAGE_KEY));
+
+            if (
+                p &&
+                typeof p.analytics === 'boolean' &&
+                typeof p.thirdparty === 'boolean'
+            ) {
+                return p;
+            }
+        } catch (e) {}
+
+        return null;
     }
 
-    function savePreferences(preferences) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(preferences));
-        applyPreferences(preferences);
-    }
+    // 3. Actualizar consentimiento
 
-    function applyPreferences(preferences) {
-        // 4. Actualizar permisos en GTM según la elección del usuario
+    function updateConsent(p) {
+
         gtag('consent', 'update', {
-            'analytics_storage': preferences.analytics ? 'granted' : 'denied',
-            'ad_storage': preferences.thirdparty ? 'granted' : 'denied',
-            'ad_user_data': preferences.thirdparty ? 'granted' : 'denied',
-            'ad_personalization': preferences.thirdparty ? 'granted' : 'denied'
+            analytics_storage: p.analytics ? 'granted' : 'denied',
+            ad_storage: p.thirdparty ? 'granted' : 'denied',
+            ad_user_data: p.thirdparty ? 'granted' : 'denied',
+            ad_personalization: p.thirdparty ? 'granted' : 'denied'
         });
 
-        // Lanzamos un evento personalizado por si quieres usarlo como activador en GTM
         window.dataLayer.push({
             event: 'cookie_consent_update',
-            consent_analytics: !!preferences.analytics,
-            consent_thirdparty: !!preferences.thirdparty
+            consent_analytics: p.analytics,
+            consent_thirdparty: p.thirdparty
         });
 
-        // 5. Si se retira el consentimiento, borrar cookies existentes
-        if (!preferences.analytics) {
+        // Eliminar cookies de Analytics si se retira el permiso
+
+        if (!p.analytics) {
             document.cookie.split(';').forEach(function (cookie) {
                 const name = cookie.split('=')[0].trim();
+
                 if (/^(_ga|_gid|_gat)/.test(name)) {
-                    document.cookie = name + '=; Max-Age=0; path=/; SameSite=Lax';
-                    document.cookie = name + '=; Max-Age=0; path=/; domain=.' + location.hostname + '; SameSite=Lax';
+                    document.cookie =
+                        name + '=; Max-Age=0; path=/; SameSite=Lax';
+
+                    document.cookie =
+                        name + '=; Max-Age=0; path=/; domain=.' +
+                        location.hostname + '; SameSite=Lax';
                 }
             });
         }
     }
 
+    let saved = getConsent();
+
+    // Aplicar preferencias antes de cargar GTM
+
+    if (saved) {
+        updateConsent(saved);
+    }
+
+    // 4. Cargar Google Tag Manager una sola vez
+
+    if (!window.benovaGTMloaded) {
+
+        window.benovaGTMloaded = true;
+
+        window.dataLayer.push({
+            'gtm.start': Date.now(),
+            event: 'gtm.js'
+        });
+
+        const script = document.createElement('script');
+
+        script.async = true;
+        script.src =
+            'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+
+        document.head.appendChild(script);
+    }
+
+    // 5. Crear barra y botón permanente
+
     document.addEventListener('DOMContentLoaded', function () {
 
-        const banner = document.getElementById('cookies-eu-banner');
-        const analytics = document.getElementById('am-analytics');
-        const thirdparty = document.getElementById('am-thirdparty');
-        const save = document.getElementById('am-save');
-        const accept = document.getElementById('am-accept-all');
-        const reject = document.getElementById('am-reject-all');
-        const message = document.getElementById('am-cookie-message');
+        const banner = document.createElement('div');
+        banner.id = 'benova-cookie-banner';
+        banner.setAttribute('role', 'dialog');
+        banner.setAttribute('aria-label', 'Configuración de cookies');
+        banner.setAttribute('aria-live', 'polite');
 
-        const preferences = getPreferences();
+        banner.innerHTML = `
+            <div class="benova-cookie-content">
 
-        if (preferences) {
-            applyPreferences(preferences);
-            if (analytics) analytics.checked = !!preferences.analytics;
-            if (thirdparty) thirdparty.checked = !!preferences.thirdparty;
-        } else if (banner) {
+                <strong>Tu privacidad importa</strong>
+
+                <p>
+                    Utilizamos cookies necesarias y, con tu permiso,
+                    cookies analíticas y de terceros.
+                </p>
+
+                <a href="/politica-de-cookies/">
+                    Política de cookies
+                </a>
+
+            </div>
+
+            <div class="benova-cookie-buttons">
+
+                <button type="button" id="bc-reject">
+                    Rechazar
+                </button>
+
+                <button type="button" id="bc-settings">
+                    Configurar
+                </button>
+
+                <button type="button" id="bc-accept">
+                    Aceptar todas
+                </button>
+
+            </div>
+
+            <div id="bc-options" hidden>
+
+                <label>
+                    <input type="checkbox" id="bc-analytics">
+                    Cookies analíticas
+                </label>
+
+                <label>
+                    <input type="checkbox" id="bc-thirdparty">
+                    Cookies de terceros
+                </label>
+
+                <button type="button" id="bc-save">
+                    Guardar preferencias
+                </button>
+
+            </div>
+        `;
+
+        document.body.appendChild(banner);
+
+        // 6. Crear icono permanente de la galleta
+
+        const tab = document.createElement('button');
+
+        tab.id = 'benova-cookie-tab';
+        tab.type = 'button';
+        tab.title = 'Configurar cookies';
+        tab.setAttribute('aria-label', 'Configurar cookies');
+
+        tab.innerHTML = `
+            <svg viewBox="0 0 24 24"
+                 fill="none"
+                 stroke="currentColor"
+                 stroke-width="1.7"
+                 stroke-linecap="round"
+                 stroke-linejoin="round">
+
+                <path d="M20 13a8.5 8.5 0 1 1-9-9
+                c0 2.5 1.5 4 4 4 0 2.5 2 4.5 5 5z"/>
+
+                <circle cx="8" cy="9" r="1"/>
+                <circle cx="12" cy="15" r="1"/>
+                <circle cx="7" cy="16" r="1"/>
+
+            </svg>
+        `;
+
+        document.body.appendChild(tab);
+
+        // 7. Referencias a controles
+
+        const options = banner.querySelector('#bc-options');
+        const analytics = banner.querySelector('#bc-analytics');
+        const thirdparty = banner.querySelector('#bc-thirdparty');
+
+        function refreshControls() {
+            analytics.checked = saved ? saved.analytics : false;
+            thirdparty.checked = saved ? saved.thirdparty : false;
+        }
+
+        // 8. Guardar preferencias
+
+        function save(preferences) {
+
+            saved = {
+                necessary: true,
+                analytics: !!preferences.analytics,
+                thirdparty: !!preferences.thirdparty
+            };
+
+            try {
+                localStorage.setItem(
+                    STORAGE_KEY,
+                    JSON.stringify(saved)
+                );
+            } catch (e) {}
+
+            updateConsent(saved);
+
+            banner.hidden = true;
+            tab.hidden = false;
+        }
+
+        // 9. Estado inicial
+
+        if (saved) {
+            banner.hidden = true;
+            tab.hidden = false;
+        } else {
             banner.hidden = false;
+            tab.hidden = true;
         }
 
-        function finish(choice) {
-            savePreferences(choice);
-            if (banner) banner.hidden = true;
-            if (message) {
-                message.textContent = 'Tu configuración de cookies se ha guardado.';
+        refreshControls();
+
+        // 10. Aceptar todas
+
+        banner.querySelector('#bc-accept').addEventListener(
+            'click',
+            function () {
+                save({
+                    analytics: true,
+                    thirdparty: true
+                });
             }
-        }
+        );
 
-        if (save) {
-            save.addEventListener('click', function () {
-                finish({
-                    necessary: true,
-                    analytics: analytics ? analytics.checked : false,
-                    thirdparty: thirdparty ? thirdparty.checked : false
-                });
-            });
-        }
+        // 11. Rechazar opcionales
 
-        if (accept) {
-            accept.addEventListener('click', function () {
-                finish({
-                    necessary: true,
-                    analytics: true,
-                    thirdparty: true
-                });
-            });
-        }
-
-        if (reject) {
-            reject.addEventListener('click', function () {
-                finish({
-                    necessary: true,
+        banner.querySelector('#bc-reject').addEventListener(
+            'click',
+            function () {
+                save({
                     analytics: false,
                     thirdparty: false
                 });
-            });
-        }
+            }
+        );
 
-        const bannerAccept = document.getElementById('cookies-accept');
-        const bannerReject = document.getElementById('cookies-reject');
+        // 12. Configurar
 
-        if (bannerAccept) {
-            bannerAccept.addEventListener('click', function () {
-                finish({
-                    necessary: true,
-                    analytics: true,
-                    thirdparty: true
+        banner.querySelector('#bc-settings').addEventListener(
+            'click',
+            function () {
+                refreshControls();
+                options.hidden = !options.hidden;
+            }
+        );
+
+        // 13. Guardar selección
+
+        banner.querySelector('#bc-save').addEventListener(
+            'click',
+            function () {
+                save({
+                    analytics: analytics.checked,
+                    thirdparty: thirdparty.checked
                 });
-            });
-        }
+            }
+        );
 
-        if (bannerReject) {
-            bannerReject.addEventListener('click', function () {
-                finish({
-                    necessary: true,
-                    analytics: false,
-                    thirdparty: false
-                });
-            });
-        }
+        // 14. Volver a abrir configuración desde la galleta
+
+        tab.addEventListener('click', function () {
+
+            refreshControls();
+
+            banner.hidden = false;
+            tab.hidden = true;
+            options.hidden = false;
+
+            banner.querySelector('#bc-settings').focus();
+
+        });
 
     });
 
