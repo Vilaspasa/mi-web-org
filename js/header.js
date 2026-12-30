@@ -13,24 +13,24 @@
   // 2. Estilos CSS unificados
   const style = document.createElement('style');
   style.textContent = `
-    .benova-header {
+     .benova-header {
       background: linear-gradient(135deg, #3e4348 0%, #4c5258 100%);
       color: #faf5ee;
-      padding: 0 0 4.2rem 0;
+      padding: 3.5rem 0 3.5rem 0; /* Equilibra el espacio arriba y abajo */
       text-align: center;
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
       border-bottom: 1px solid #D6B95E;
       position: relative;
     }
 
-    /* Menú hamburguesa integrado */
+    /* Menú hamburguesa bajado a la altura del subtítulo */
     .benova-nav-top {
-      position: relative;
+      position: absolute;
+      bottom: 22px; /* Distancia desde el borde inferior dorado */
+      right: 5%;
       display: flex;
       justify-content: flex-end;
       align-items: center;
-      padding: 15px 5%;
-      margin-bottom: 1.25rem;
       z-index: 1000;
     }
 
@@ -54,7 +54,8 @@
       height: 2px;
       background: #D6B95E;
     }
-      .menu-enlaces {
+
+    .benova-enlaces {
       display: none;
       position: absolute;
       top: calc(100% + 12px); /* Se abre justo debajo del botón */
@@ -66,7 +67,6 @@
       text-align: left;
       z-index: 1001;
     }
-
 
     .benova-enlaces.menu-abierto {
       display: flex;
