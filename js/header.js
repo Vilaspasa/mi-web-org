@@ -54,12 +54,11 @@
       height: 2px;
       background: #D6B95E;
     }
-
-    .benova-enlaces {
+      .menu-enlaces {
       display: none;
       position: absolute;
-      top: 100%;
-      right: 5%;
+      top: calc(100% + 12px); /* Se abre justo debajo del botón */
+      right: 0;               /* Alineado perfecto con el borde derecho del botón */
       min-width: 220px;
       background: #3e4348;
       border: 1px solid #6F5C2D;
@@ -67,6 +66,7 @@
       text-align: left;
       z-index: 1001;
     }
+
 
     .benova-enlaces.menu-abierto {
       display: flex;
