@@ -59,8 +59,6 @@ body {
 /* TARJETAS */
 
 
-/* TARJETAS */
-
 .tarjeta,
 .articulo-sidebar {
     background: #1e293b;
@@ -167,14 +165,18 @@ body {
 .contenido-principal figure {
     margin: 28px 0;
     width: 100%;
+    max-width: 100%;
 }
 
-.contenido-principal figure img {
+.contenido-principal figure img,
+.tarjeta img {
     display: block;
     width: 100%;
+    max-width: 100%;
     height: auto;
     border-radius: 10px;
 }
+
 
 .contenido-principal figcaption {
     font-size: 0.85rem;
