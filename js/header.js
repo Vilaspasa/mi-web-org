@@ -151,7 +151,6 @@
           <a href="/index">Inicio</a>
 <a href="/la-daga-de-tutankamon">La daga de Tutankamòn</a>
 <a href="/voyager">Voyager¿sabemos donde esta realmente?</a>
-
 <a href="/del-cielo-al-faraon">Del cielo al Faraón</a>
       <a href="/oklo">Oklo-el reactor nuclear Terrestre</a>
     <a href="/gliese-445">Gliese-445-Esperando a Voyager 1</a>
