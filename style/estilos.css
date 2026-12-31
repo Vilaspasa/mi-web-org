@@ -271,12 +271,17 @@ p {
    IMÁGENES
    ========================================= */
 
+/* =========================================
+   IMÁGENES
+   ========================================= */
+
 figure {
     margin: 2rem auto;
     text-align: center;
     max-width: 100%;
 }
 
+/* Estilo base por defecto (si no lleva clase específica) */
 figure img {
     display: block;
     max-width: 100%;
@@ -289,12 +294,43 @@ figure img {
     border: 1px solid #dcd6c8;
 }
 
+/* 1. HORIZONTALES (Todas iguales: proporción panorámica 16:9) */
+figure.horizontal img,
+figure img.horizontal {
+    width: 100%;
+    max-width: 680px;
+    aspect-ratio: 16 / 9;
+    max-height: none;
+    object-fit: cover; /* Usa 'contain' si son esquemas/gráficos con texto */
+}
+
+/* 2. VERTICALES (Todas iguales: proporción retrato 3:4) */
+figure.vertical img,
+figure img.vertical {
+    width: 100%;
+    max-width: 345px;
+    aspect-ratio: 3 / 4;
+    max-height: none;
+    object-fit: cover;
+}
+
+/* 3. CUADRADAS (Todas iguales: proporción 1:1) */
+figure.cuadrada img,
+figure img.cuadrada {
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 1 / 1;
+    max-height: none;
+    object-fit: cover;
+}
+
 figcaption {
     font-size: 0.88rem;
     font-style: italic;
     color: #666;
     margin-top: 0.6rem;
 }
+
 /* =========================================
    FOOTER GLOBAL BENOVA16
    ========================================= */
