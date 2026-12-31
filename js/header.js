@@ -198,4 +198,14 @@
   } else {
     insertarHeader();
   }
+
+  // Cargar el visor de imágenes automáticamente sin tocar los HTML
+  if (!document.getElementById('benova-lightbox-script')) {
+    const lbScript = document.createElement('script');
+    lbScript.id = 'benova-lightbox-script';
+    lbScript.src = '/js/lightbox.js'; // <-- Pon aquí la ruta real donde guardes lightbox.js
+    lbScript.defer = true;
+    document.head.appendChild(lbScript);
+  }
+
 })();
