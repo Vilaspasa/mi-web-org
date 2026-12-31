@@ -207,5 +207,12 @@
     lbScript.defer = true;
     document.head.appendChild(lbScript);
   }
+  if (!document.getElementById('benova-scrolltop-script')) {
+    const stScript = document.createElement('script');
+    stScript.id = 'benova-scrolltop-script';
+    stScript.src = '/js/scroll-top.js'; // Ajusta la ruta a tu carpeta
+    stScript.defer = true;
+    document.head.appendChild(stScript);
+  }
 
 })();
