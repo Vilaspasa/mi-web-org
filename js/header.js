@@ -155,7 +155,7 @@
       <a href="/oklo">Oklo-el reactor nuclear Terrestre</a>
     <a href="/gliese-445">Gliese-445-Esperando a Voyager 1</a>
         <a href="/el-rastro-de-kharga>El rastro de Kharga</a>
-     <a href="/a-un-dia-luz">A un dia/luz</a>
+     <a href="/a-un-dia-luz">A un dia luz</a>
    <a href="/la-recepcion-de-la-senal">La recepcion de la señal</a>
  <a href="/la-tecnologia-de-voyager">La tecnología de Voyager</a>
  <a href="/viaje-interestelar">Viaje inter-estelar</a>
