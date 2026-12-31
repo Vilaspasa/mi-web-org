@@ -144,10 +144,17 @@
           <span></span>
         </button>
         <div class="menu-enlaces benova-enlaces">
-          <a href="/">Inicio</a>
-          <a href="/la-daga-de-tutankamon">La daga de Tutankamón</a>
-          <a href="/el-meteorito/">El meteorito</a>
-          <a href="/oklo">Oklo: el reactor natural</a>
+               <a href="/voyager">Voyager¿sabemos donde esta realmente?</a>
+      <a href="/el-regalo-a-tutankamon">El regalo a Tutankamón</a>
+ <a href="/las-piedras-de-la-empunadura/">Las piedras de la empuñadura</a>
+<a href="/del-cielo-al-faraon">Del cielo al Faraón</a>
+      <a href="/oklo">Oklo-el reactor nuclear Terrestre</a>
+    <a href="/gliese-445">Gliese-445-Esperando a Voyager 1</a>
+        <a href="/el-rastro-de-kharga>El rastro de Kharga</a>
+     <a href="/a-un-dia-luz">A un dia/luz</a>
+   <a href="/la-recepcion-de-la-senal">La recepcion de la señal</a>
+ <a href="/la-tecnologia-de-voyager">La tecnología de Voyager</a>
+ <a href="/viaje-interestelar">Viaje inter-estelar</a>
         </div>
       </nav>
 
