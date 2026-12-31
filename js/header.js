@@ -13,10 +13,10 @@
   // 2. Estilos CSS unificados
   const style = document.createElement('style');
   style.textContent = `
-     .benova-header {
+    .benova-header {
       background: linear-gradient(135deg, #3e4348 0%, #4c5258 100%);
       color: #faf5ee;
-      padding: 3.5rem 0 3.5rem 0; /* Equilibra el espacio arriba y abajo */
+      padding: 3.5rem 0 3.5rem 0;
       text-align: center;
       font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
       border-bottom: 1px solid #D6B95E;
@@ -26,7 +26,7 @@
     /* Menú hamburguesa bajado a la altura del subtítulo */
     .benova-nav-top {
       position: absolute;
-      bottom: 22px; /* Distancia desde el borde inferior dorado */
+      bottom: 22px;
       right: 5%;
       display: flex;
       justify-content: flex-end;
@@ -58,8 +58,8 @@
     .benova-enlaces {
       display: none;
       position: absolute;
-      top: calc(100% + 12px); /* Se abre justo debajo del botón */
-      right: 0;               /* Alineado perfecto con el borde derecho del botón */
+      top: calc(100% + 12px);
+      right: 0;
       min-width: 220px;
       background: #3e4348;
       border: 1px solid #6F5C2D;
@@ -112,6 +112,10 @@
       margin: 0;
       letter-spacing: 0.04em;
       line-height: 1.1;
+      /* Relieve / Sombra flotante idéntica a la imagen */
+      text-shadow:
+        2px 5px 6px rgba(10, 12, 15, 0.65),
+        4px 12px 18px rgba(10, 12, 15, 0.50);
     }
 
     .benova-line {
@@ -144,20 +148,19 @@
           <span></span>
         </button>
         <div class="menu-enlaces benova-enlaces">
-               <a href="/voyager">Voyager¿sabemos donde esta realmente?</a>
-      <a href="/el-regalo-a-tutankamon">El regalo a Tutankamón</a>
- <a href="/las-piedras-de-la-empunadura/">Las piedras de la empuñadura</a>
-<a href="/del-cielo-al-faraon">Del cielo al Faraón</a>
-      <a href="/oklo">Oklo-el reactor nuclear Terrestre</a>
-    <a href="/gliese-445">Gliese-445-Esperando a Voyager 1</a>
-        <a href="/el-rastro-de-kharga>El rastro de Kharga</a>
-     <a href="/a-un-dia-luz">A un dia/luz</a>
-   <a href="/la-recepcion-de-la-senal">La recepcion de la señal</a>
- <a href="/la-tecnologia-de-voyager">La tecnología de Voyager</a>
- <a href="/viaje-interestelar">Viaje inter-estelar</a>
+          <a href="/voyager">Voyager¿sabemos donde esta realmente?</a>
+          <a href="/el-regalo-a-tutankamon">El regalo a Tutankamón</a>
+          <a href="/las-piedras-de-la-empunadura/">Las piedras de la empuñadura</a>
+          <a href="/del-cielo-al-faraon">Del cielo al Faraón</a>
+          <a href="/oklo">Oklo-el reactor nuclear Terrestre</a>
+          <a href="/gliese-445">Gliese-445-Esperando a Voyager 1</a>
+          <a href="/el-rastro-de-kharga">El rastro de Kharga</a>
+          <a href="/a-un-dia-luz">A un dia/luz</a>
+          <a href="/la-recepcion-de-la-senal">La recepcion de la señal</a>
+          <a href="/la-tecnologia-de-voyager">La tecnología de Voyager</a>
+          <a href="/viaje-interestelar">Viaje inter-estelar</a>
         </div>
       </nav>
-
       <div class="benova-container">
         <h1 class="benova-title">Benova16</h1>
         <div class="benova-line"></div>
