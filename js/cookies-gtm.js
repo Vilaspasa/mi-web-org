@@ -184,7 +184,8 @@
                  stroke="currentColor"
                  stroke-width="1.7"
                  stroke-linecap="round"
-                 stroke-linejoin="round">
+                 stroke-linejoin="round"
+                 style="width: 32px; height: 32px;">
 
                 <path d="M20 13a8.5 8.5 0 1 1-9-9
                 c0 2.5 1.5 4 4 4 0 2.5 2 4.5 5 5z"/>
@@ -196,9 +197,14 @@
             </svg>
         `;
 
+        tab.style.left = '24px';
+        tab.style.right = 'auto';
+        tab.style.width = '60px';
+        tab.style.height = '60px';
+
         document.body.appendChild(tab);
 
-        // 7. Referencias a controles
+     // 7. Referencias a controles
 
         const options = banner.querySelector('#bc-options');
         const analytics = banner.querySelector('#bc-analytics');
