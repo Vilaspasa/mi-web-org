@@ -276,9 +276,27 @@ Es una conversación tecnológica entre dos extremos separados por una distancia
           <li><a href="/la-tecnologia-de-voyager" class="enlace-articulo">La tecnología de Voyager</a></li>
         </ul>
       </section>
+             <section class="articulo-sidebar">
+ <span class="etiqueta">Sitio externo de Art Mediteranean</span>
+    <h2>DE INTERÉS</h2>
+<ul id="enlaces-mediterranean">
+  <li><a href="/art-rupestre">Art rupestre Mediterrani</a></li>
+  <li><a href="/nova-tabarca">Nova Tabarca</a></li>
+  <li><a href="/miradors-arc-mediterrani">Miradors Mediterrani Español</a></li>
+  <li><a href="/delta-nil-mediterrani">Delta del Nil i el Mediterrani</a></li>
+  <li><a href="/far-alexandria">Far d’Alexandria</a></li>
+  <li><a href="/naucratis">Naucratis</a></li>
+  <li><a href="/taposiris-magna">Taposiris Magna</a></li>
+  <li><a href="/marsa-matruh">Marsa Matruh</a></li>
+  <li><a href="/biblioteca-alexandria">Biblioteca d’Alexandria</a></li>
+</ul>
 
-    
-
+<script>
+  document.querySelectorAll('#enlaces-mediterranean a').forEach(a => {
+    a.href = 'https://artmediterranean.cat' + a.getAttribute('href');
+  });
+</script>
+             </section>
     </aside>
 </article>
 
