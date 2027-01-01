@@ -149,6 +149,8 @@
         </button>
         <div class="menu-enlaces benova-enlaces">
           <a href="/index">Inicio</a>
+
+ <a href="/piramides-guiza-alineadas-orion-ciencia">Las piramides de Guiza alineadas con Orion</a>
           <a href="/voyager-1-a-un-dia-luz">Voyaager 1 a un dia luz</a>
 <a href="/voyager">Voyager¿sabemos donde esta realmente?</a>
 <a href="/del-cielo-al-faraon">Del cielo al Faraón</a>
