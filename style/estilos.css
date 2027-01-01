@@ -572,5 +572,122 @@ figcaption {
         height: 28px;
     }
 }
+/* =========================================
+   ESTILO CLÁSICO / PRIMIGENIO (.primer)
+   ========================================= */
+
+.primer {
+    font-family: 'Georgia', serif;
+    line-height: 1.75;
+    color: #222222;
+    background-color: #faf9f6;
+    max-width: 760px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    border-radius: 8px;
+    border: 1px solid #e6e1d6;
+    text-align: left;
+}
+
+.primer header {
+    border-bottom: 1px solid #dcd6c8;
+    margin-bottom: 2rem;
+    padding-bottom: 1.2rem;
+}
+
+.primer h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+    color: #111111;
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.03em;
+}
+
+.primer .subtitulo {
+    font-size: 1.35rem;
+    font-weight: normal;
+    font-style: italic;
+    color: #555555;
+    margin: 0;
+}
+
+.primer h2 {
+    font-size: 1.5rem;
+    color: #2c2a29;
+    margin-top: 2.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.primer p {
+    color: #222222;
+    margin-bottom: 1.2rem;
+}
+
+.primer ul {
+    margin-bottom: 1.5rem;
+    padding-left: 1.4rem;
+}
+
+.primer li {
+    color: #222222;
+    margin-bottom: 0.8rem;
+}
+
+.primer a {
+    color: #222222;
+    text-decoration: none;
+    border-bottom: 1px solid #999999;
+    font-weight: normal;
+}
+
+.primer a:hover {
+    color: #000000;
+    border-bottom-color: #111111;
+}
+
+.primer figure {
+    margin: 2rem auto;
+    text-align: center;
+    max-width: 100%;
+}
+
+.primer figure img {
+    display: block;
+    max-width: 100%;
+    max-height: 460px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 4px;
+    border: 1px solid #dcd6c8;
+}
+
+.primer figcaption {
+    font-size: 0.88rem;
+    font-style: italic;
+    color: #666666;
+    margin-top: 0.6rem;
+}
+
+/* Adaptación móvil para .primer */
+@media (max-width: 600px) {
+    .primer {
+        padding: 1.5rem 1.2rem;
+    }
+
+    .primer h1 {
+        font-size: 1.85rem;
+    }
+
+    .primer h2 {
+        font-size: 1.3rem;
+    }
+
+    .primer figure img {
+        max-height: 360px;
+    }
+}
 
 
